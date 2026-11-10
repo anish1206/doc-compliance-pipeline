@@ -60,6 +60,8 @@ You can run the project in **two ways**:
   kubectl apply -f k8s/
   ```
 
+   The Kubernetes deployment runs two Flask web-app Pods behind `web-app-service` (NodePort `30500`). The scanner worker and Redis remain single replicas.
+
 4. **Open the Web App in Browser:**
   ```powershell
   minikube service web-app-service
