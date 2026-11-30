@@ -21,9 +21,7 @@ This project implements an automated, secure **Hybrid Cloud Compliance & Analyti
 
 Watch a short walkthrough of the pipeline in action:
 
-[![Project Demo](docs/design/final_architecture.png)](docs/design/CC_proj.mp4)
-
-**[Watch Demo Video (CC_proj.mp4)](docs/design/CC_proj.mp4)**
+<video src="docs/design/CC_proj.mp4" width="100%" controls></video>
 
 ---
 
